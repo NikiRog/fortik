@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Фортнавес — навесы на заказ в Электростали и Московской области. Настройте размеры, форму кровли и материал в 3D-конфигураторе.">
+  <meta name="theme-color" content="#f2f4f7">
+  <title>Фортнавес — навесы в Электростали</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%233267b1'/%3E%3Cpath d='M12 31 32 15l20 16M18 29v22M46 29v22M18 33h28' fill='none' stroke='%23f7faff' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24">
+      <path d="M6 18 18 6M7 6h11v11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24">
+      <path d="M7.1 3.8 4.8 5.1c-.8.4-1.1 1.4-.8 2.2 2.1 5.8 6.8 10.5 12.6 12.6.8.3 1.8 0 2.2-.8l1.3-2.3c.4-.7.2-1.6-.5-2l-3.3-1.9c-.6-.4-1.5-.2-1.9.4l-1.1 1.4a14.2 14.2 0 0 1-4-4l1.4-1.1c.6-.4.8-1.3.4-1.9L9.1 4.3c-.4-.7-1.3-.9-2-.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-rotate" viewBox="0 0 24 24">
+      <path d="M19.4 9A8 8 0 1 0 20 15M19.4 9V4M19.4 9h-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Фортнавес — на главную">
+        <svg class="brand-mark" viewBox="0 0 44 38" aria-hidden="true">
+          <path d="M3 16 22 5l19 11M8 15v18M36 15v18M8 18h28M22 7v11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="M3 16h38" fill="none" stroke="currentColor" stroke-width="2.4"/>
+        </svg>
+        <span class="brand-name">ФОРТ<span>НАВЕС</span></span>
+      </a>
+      <span class="header-location">Электросталь<br>Московская область</span>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#catalog">Виды навесов</a>
+        <a href="#construction">Конструкция</a>
+        <a href="#process">Как мы работаем</a>
+      </nav>
+      <a class="header-phone" href="tel:+79261443320">
+        <span>Обсудить проект</span>
+        +7 (926) 144-33-20
+      </a>
+      <a class="mobile-phone" href="tel:+79261443320" aria-label="Позвонить в Фортнавес">
+        <svg aria-hidden="true"><use href="#icon-phone"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span>Навесы на заказ</span> / Электросталь</p>
+        <h1 id="hero-title">Навес под<br>ваш дом.<br><em>Не наоборот.</em></h1>
+        <p class="hero-lead">Проектируем конструкцию под участок, машину или террасу. Выберите параметры — и получите понятную основу для разговора о проекте.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact">Заказать навес<svg aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+          <a class="text-link" href="#catalog">Посмотреть варианты<span aria-hidden="true">↓</span></a>
+        </div>
+        <dl class="hero-notes">
+          <div>
+            <dt>01 / Геометрия</dt>
+            <dd>По вашим размерам,<br>а не по шаблону</dd>
+          </div>
+          <div>
+            <dt>02 / Расчёт</dt>
+            <dd>Смета после уточнения<br>деталей проекта</dd>
+          </div>
+        </dl>
+      </div>
+
+      <figure class="hero-visual">
+        <div class="hero-photo">
+          <img src="assets/catalog/car.jpg" alt="Автомобильный навес рядом с частным домом" width="1400" height="788" loading="eager" fetchpriority="high" decoding="async">
+          <span class="hero-visual-tag">01 / Навес для автомобиля</span>
+        </div>
+        <figcaption class="hero-visual-caption">
+          <span>Пространство под крышей</span>
+          <span>По вашим размерам</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="catalog-section shell section-space" id="catalog" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <p class="section-index">/ 01 — Назначение</p>
+        <h2 id="catalog-title">Каждому месту —<br><em>свой навес.</em></h2>
+        <p>Выберите близкий сценарий и оставьте контакты — мы уточним детали и рассчитаем конструкцию под вашу задачу.</p>
+      </div>
+
+      <div class="catalog-grid">
+        <button class="canopy-card card-car" type="button" data-preset="car" data-category="Автомобильный навес" aria-label="Оставить заявку на автомобильный навес" aria-haspopup="dialog">
+          <span class="card-top"><span>01 / Автомобильный</span><svg aria-hidden="true"><use href="#icon-arrow-up"/></svg></span>
+          <img class="card-photo" src="assets/catalog/car.jpg" alt="Автомобильный навес рядом с частным домом" width="1400" height="788" loading="lazy" decoding="async">
+          <span class="card-bottom"><span><strong>Для одной или двух машин</strong><small>Свободный въезд, защита кузова и места рядом с автомобилем.</small></span><span class="card-tag">Арочный · от 4 × 6 м</span></span>
+        </button>
+
+        <button class="canopy-card card-terrace" type="button" data-preset="terrace" data-category="Навес для террасы" aria-label="Оставить заявку на навес для террасы" aria-haspopup="dialog">
+          <span class="card-top"><span>02 / Терраса</span><svg aria-hidden="true"><use href="#icon-arrow-up"/></svg></span>
+          <img class="card-photo" src="assets/catalog/terrace.jpg" alt="Навес над террасой с обеденной зоной" width="1200" height="1200" loading="lazy" decoding="async">
+          <span class="card-bottom"><span><strong>Для террасы и веранды</strong><small>Светлая кровля и аккуратное примыкание к дому.</small></span><span class="card-tag">Односкатный</span></span>
+        </button>
+
+        <button class="canopy-card card-entry" type="button" data-preset="entry" data-category="Навес над входом" aria-label="Оставить заявку на навес над входом" aria-haspopup="dialog">
+          <span class="card-top"><span>03 / Входная группа</span><svg aria-hidden="true"><use href="#icon-arrow-up"/></svg></span>
+          <img class="card-photo card-photo-entry" src="assets/catalog/entry.jpg" alt="Небольшой козырёк над входной дверью дома" width="1200" height="1800" loading="lazy" decoding="async">
+          <span class="card-bottom"><span><strong>Над крыльцом и дверью</strong><small>Компактная защита входа от дождя и снега.</small></span><span class="card-tag">Компактный</span></span>
+        </button>
+
+        <button class="canopy-card card-garden" type="button" data-preset="garden" data-category="Дачный навес" aria-label="Оставить заявку на дачный навес" aria-haspopup="dialog">
+          <span class="card-top"><span>04 / Дача</span><svg aria-hidden="true"><use href="#icon-arrow-up"/></svg></span>
+          <img class="card-photo card-photo-garden" src="assets/catalog/garden.jpg" alt="Садовая беседка с местом для отдыха" width="1200" height="1800" loading="lazy" decoding="async">
+          <span class="card-bottom"><span><strong>Для отдыха на участке</strong><small>Обеденная зона, место у мангала или тихий уголок в саду.</small></span><span class="card-tag">Двускатный</span></span>
+        </button>
+
+        <button class="canopy-card card-utility" type="button" data-preset="utility" data-category="Хозяйственный навес" aria-label="Оставить заявку на хозяйственный навес" aria-haspopup="dialog">
+          <span class="card-top"><span>05 / Хозяйственный</span><svg aria-hidden="true"><use href="#icon-arrow-up"/></svg></span>
+          <img class="card-photo" src="assets/catalog/utility.jpg" alt="Дрова, хранящиеся под хозяйственным навесом" width="1200" height="1800" loading="lazy" decoding="async">
+          <span class="card-bottom"><span><strong>Для дров и инвентаря</strong><small>Открытый доступ и крыша над тем, что не должно промокнуть.</small></span><span class="card-tag">Практичный</span></span>
+        </button>
+
+        <button class="canopy-card card-commercial" type="button" data-preset="commercial" data-category="Коммерческий навес" aria-label="Оставить заявку на коммерческий навес" aria-haspopup="dialog">
+          <span class="card-top"><span>06 / Коммерческий</span><svg aria-hidden="true"><use href="#icon-arrow-up"/></svg></span>
+          <img class="card-photo" src="assets/catalog/commercial.jpg" alt="Большой козырёк над входом в коммерческое здание" width="1200" height="800" loading="lazy" decoding="async">
+          <span class="card-bottom"><span><strong>Для парковки или торговли</strong><small>Конструкция большего пролёта под задачи бизнеса и общих пространств.</small></span><span class="card-tag">Большой пролёт</span></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="construction-section section-space" id="construction" aria-labelledby="construction-title">
+      <div class="shell">
+        <div class="section-heading section-heading-dark">
+          <p class="section-index">/ 02 — Конструкция</p>
+          <h2 id="construction-title">Снаружи — просто.<br><em>Внутри — продумано.</em></h2>
+          <p>На внешний вид навеса влияют не только цвет и кровля. Важны пролёты, уклон, примыкание к дому и то, как конструкция стоит на участке.</p>
+        </div>
+
+        <div class="configurator" id="configurator">
+          <div class="config-heading">
+            <div>
+              <span class="live-dot" aria-hidden="true"></span>
+              <span>3D-конфигуратор</span>
+            </div>
+            <span class="config-heading-note">Модель обновляется сразу</span>
+          </div>
+
+          <div class="config-embed">
+            <iframe src="https://cfg.obliq-tech.com/embed/DNUEASwmvb" title="Конфигуратор навесов Фортнавес" width="100%" height="800" style="display:block;border:0;border-radius:16px;overflow:hidden;color-scheme:light;width:100%;max-width:100%;height:800px" allow="fullscreen; clipboard-write" loading="lazy"></iframe>
+          </div>
+          <p class="config-disclaimer">Интерактивный 3D-конфигуратор. Итоговая конструкция зависит от участка и согласованного проекта.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-section shell section-space" id="process" aria-labelledby="process-title">
+      <div class="section-heading process-heading">
+        <p class="section-index">/ 03 — Порядок работы</p>
+        <h2 id="process-title">От идеи до навеса —<br><em>по понятному маршруту.</em></h2>
+      </div>
+      <ol class="process-list">
+        <li><span class="process-number">01</span><div><h3>Размеры и задача</h3><p>Вы присылаете конфигурацию или просто рассказываете, что должно находиться под навесом.</p></div><span class="process-mark">Старт</span></li>
+        <li><span class="process-number">02</span><div><h3>Детали и смета</h3><p>Уточняем особенности участка, конструкцию и материалы. После этого рассчитываем проект.</p></div><span class="process-mark">Проект</span></li>
+        <li><span class="process-number">03</span><div><h3>Изготовление</h3><p>Готовим элементы конструкции в соответствии с согласованными размерами и покрытием.</p></div><span class="process-mark">Цех</span></li>
+        <li><span class="process-number">04</span><div><h3>Установка</h3><p>Согласовываем монтаж и размещаем навес на подготовленном для него месте.</p></div><span class="process-mark">Участок</span></li>
+      </ol>
+    </section>
+
+    <section class="contact-section shell section-space" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div class="contact-copy">
+          <p class="section-index">/ 04 — Обсудить проект</p>
+          <h2 id="contact-title">Начнём<br><em>с ваших размеров.</em></h2>
+          <p>Можно отправить готовую конфигурацию или позвонить и описать задачу своими словами.</p>
+          <div class="direct-contacts">
+            <a href="tel:+79261443320"><span>Телефон</span>+7 (926) 144-33-20<svg aria-hidden="true"><use href="#icon-arrow-up"/></svg></a>
+            <a href="mailto:fortnaves@mail.ru"><span>Почта</span>fortnaves@mail.ru<svg aria-hidden="true"><use href="#icon-arrow-up"/></svg></a>
+          </div>
+          <p class="contact-geo">Рабочая ул., 41, Электросталь<br>Московская область</p>
+        </div>
+
+        <form class="contact-form" id="requestForm">
+          <div class="form-heading"><span>Заявка на расчёт</span><span>Все поля со * обязательны</span></div>
+          <label class="text-field" for="nameInput"><span>Ваше имя *</span><input id="nameInput" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required></label>
+          <label class="text-field" for="phoneInput"><span>Телефон *</span><input id="phoneInput" name="phone" type="tel" autocomplete="tel" placeholder="+7 ___ ___ ____" required></label>
+          <label class="text-field" for="commentInput"><span>Комментарий</span><textarea id="commentInput" name="comment" rows="3" placeholder="Например, навес для двух машин рядом с домом"></textarea></label>
+          <div class="form-config">
+            <span>Параметры навеса</span>
+            <strong>Укажите их в комментарии</strong>
+            <small>Размеры, форма кровли и покрытие из конфигуратора.</small>
+          </div>
+          <label class="consent-field" for="consentInput">
+            <input id="consentInput" name="consent" type="checkbox" required>
+            <span>Я соглашаюсь на обработку персональных данных</span>
+          </label>
+          <button class="button button-primary form-submit" type="submit"><span>Отправить заявку</span><svg aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+          <p class="form-note">После отправки вы увидите подтверждение на экране.</p>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="request-dialog" id="categoryDialog" aria-labelledby="categoryDialogTitle">
+    <div class="request-dialog-inner">
+      <button class="dialog-close" type="button" data-close-dialog aria-label="Закрыть форму"><span aria-hidden="true">×</span></button>
+      <p class="section-index">/ Заявка на расчёт</p>
+      <h2 id="categoryDialogTitle">Обсудим ваш навес</h2>
+      <p class="dialog-category" id="selectedCategory"></p>
+      <p class="dialog-intro">Оставьте контакты — мы уточним размеры, особенности участка и пожелания к конструкции.</p>
+      <form id="categoryRequestForm">
+        <label class="text-field" for="categoryNameInput"><span>Ваше имя *</span><input id="categoryNameInput" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required></label>
+        <label class="text-field" for="categoryPhoneInput"><span>Телефон *</span><input id="categoryPhoneInput" name="phone" type="tel" autocomplete="tel" placeholder="+7 ___ ___ ____" required></label>
+        <label class="text-field" for="categoryEmailInput"><span>Почта *</span><input id="categoryEmailInput" name="email" type="email" autocomplete="email" placeholder="name@example.ru" required></label>
+        <label class="consent-field" for="categoryConsentInput">
+          <input id="categoryConsentInput" name="consent" type="checkbox" required>
+          <span>Я соглашаюсь на обработку персональных данных</span>
+        </label>
+        <button class="button button-primary form-submit" type="submit"><span>Отправить заявку</span><svg aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+        <p class="form-note">После отправки вы увидите подтверждение на экране.</p>
+        <p class="form-status" id="categoryFormStatus" role="status"></p>
+      </form>
+    </div>
+  </dialog>
+
+  <footer class="site-footer shell">
+    <a class="brand footer-brand" href="#top" aria-label="Фортнавес — наверх">
+      <svg class="brand-mark" viewBox="0 0 44 38" aria-hidden="true"><path d="M3 16 22 5l19 11M8 15v18M36 15v18M8 18h28M22 7v11M3 16h38" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>
+      <span class="brand-name">ФОРТ<span>НАВЕС</span></span>
+    </a>
+    <p>Навесы на заказ<br>Рабочая ул., 41, Электросталь<br>Московская область</p>
+    <p class="footer-note">Пространство под крышей.<br>По вашим размерам.</p>
+    <p class="copyright">© <span id="currentYear">2026</span> Фортнавес</p>
+  </footer>
+</body>
+</html>
